@@ -1,3 +1,4 @@
+%%writefile requirement.txt
 streamlit
 pandas
 matplotlib
